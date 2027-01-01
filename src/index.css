@@ -1,0 +1,125 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Core Brand & Semantic Tokens from KG Campus Design System */
+  --color-primary-green: #00A86B;
+  --color-dark-navy: #10192C;
+  --color-light-mint: #E8F8F2;
+  --color-secondary-text: #475569;
+  --color-border: #E2E8F0;
+  --color-success: #16A34A;
+  --color-on-success: #FFFFFF;
+  --color-warning: #F59E0B;
+  --color-on-warning: #10192C;
+  --color-error: #DC2626;
+  --color-on-error: #FFFFFF;
+
+  /* Light Theme Surface Tokens */
+  --color-light-primary: #00875A;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #E8F8F2;
+  --color-light-on-primary-container: #006644;
+  --color-light-background: #F8FAFC;
+  --color-light-on-background: #10192C;
+  --color-light-surface: #FFFFFF;
+  --color-light-on-surface: #10192C;
+  --color-light-surface-variant: #F1F5F9;
+  --color-light-on-surface-variant: #475569;
+  --color-light-outline: #E2E8F0;
+  --color-light-outline-variant: #CBD5E1;
+
+  /* Dark Theme Surface Tokens */
+  --color-dark-primary: #34D399;
+  --color-dark-on-primary: #062E20;
+  --color-dark-primary-container: #064E3B;
+  --color-dark-on-primary-container: #A7F3D0;
+  --color-dark-background: #0B1120;
+  --color-dark-on-background: #F1F5F9;
+  --color-dark-surface: #1E293B;
+  --color-dark-on-surface: #F1F5F9;
+  --color-dark-surface-variant: #334155;
+  --color-dark-on-surface-variant: #CBD5E1;
+  --color-dark-outline: #334155;
+  --color-dark-outline-variant: #475569;
+
+  /* Typography Scale */
+  --font-display: "Poppins", system-ui, sans-serif;
+  --font-headline: "Poppins", system-ui, sans-serif;
+  --font-title: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+@keyframes kg-progress {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+.kg-loader-bar {
+  animation: kg-progress 1.4s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@keyframes kg-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.kg-animate-enter {
+  animation: kg-fade-up 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes kg-modal-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.kg-animate-modal {
+  animation: kg-modal-pop 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kg-loader-bar,
+  .kg-animate-enter,
+  .kg-animate-modal {
+    animation: none;
+  }
+}
+
+/* Hide scrollbars cleanly for horizontal pill tab scrollers */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

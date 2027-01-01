@@ -1,0 +1,236 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Dashboard — KG Campus</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="13e1f4af58e3852d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-green': '#00A86B',
+        'dark-navy': '#10192C',
+        'light-mint': '#E8F8F2',
+        'secondary-text': '#475569',
+        'border': '#E2E8F0',
+        'success': '#16A34A',
+        'on-success': '#FFFFFF',
+        'warning': '#F59E0B',
+        'on-warning': '#10192C',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'light-primary': '#00875A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E8F8F2',
+        'light-on-primary-container': '#006644',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#10192C',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#10192C',
+        'light-surface-variant': '#F1F5F9',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#E2E8F0',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#34D399',
+        'dark-on-primary': '#062E20',
+        'dark-primary-container': '#064E3B',
+        'dark-on-primary-container': '#A7F3D0',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#1E293B',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#334155',
+        'dark-outline-variant': '#475569',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-background flex flex-col justify-between pb-20">
+    <main class="flex flex-col gap-5 px-4 pt-5 pb-4">
+      <!-- Page Header -->
+      <header class="flex items-center justify-between">
+        <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Profile</h1>
+        <button type="button" class="font-label text-label-md text-light-on-primary-container bg-light-primary-container px-3 py-1.5 rounded-full">
+          <span data-design-text-token="label-md">Switch Child</span>
+        </button>
+      </header>
+
+      <!-- Student Identity Card -->
+      <section aria-label="Student profile" class="p-4 rounded-lg bg-light-surface border border-light-outline shadow-sm flex flex-col gap-4">
+        <div class="flex items-center gap-3.5">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgtNWQUpRJLnFQfhDljHzqaNpUkHmooDvj-XAAyb8RWGjRbk0WyVJQBmzlXiciOi0mZv1MOzmhUCLeX5oT0cHR1CcDGCgECM3w4WOQvjz4qQPY0Ffnozy2_zAvYkwB9V9Bms3ehN75XxZeYYE5UCXp1xyqhw5fQ646SSNMgG-M1ftr5Slyhnb-nJshaUFGIix3fXExewRn0p1HrfcmpmjzrGxRsQr2fsVoxqX6Iqtm3RVLsO1ggATD" alt="Aarav Sharma" class="w-16 h-16 rounded-full object-cover border border-light-outline shrink-0" data-stitch-original-src="8ddc54681597d940===../../images/student_aarav.jpg">
+          <div class="flex flex-col gap-0.5">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Aarav Sharma</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Class 5 – Section A • Roll 14</p>
+            <span class="font-mono text-mono-md text-light-on-primary-container tabular-nums" data-design-text-token="mono-md">Adm: KGC-2041</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3 pt-3 border-t border-light-outline">
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Date of Birth</span>
+            <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">14 Aug 2016</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Blood Group</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">O Positive</span>
+          </div>
+        </div>
+
+        <!-- COMPONENT: button-with-icon -->
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md bg-light-surface border border-light-outline text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-[18px] text-light-on-primary-container" aria-hidden="true">badge</span>
+          <span data-design-text-token="label-lg">Download Student ID Card</span>
+        </button>
+      </section>
+
+      <!-- Parent & Contact Information -->
+      <section aria-label="Parent and contact details" class="p-4 rounded-lg bg-light-surface border border-light-outline shadow-sm flex flex-col gap-3">
+        <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Parent &amp; Contact</h2>
+        <div class="flex flex-col gap-2.5">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Parent Name</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Vikram Sharma</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Mobile</span>
+            <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">+91 98765 43210</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Emergency</span>
+            <span class="font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">+91 98765 11223</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- School Information -->
+      <section aria-label="School details" class="p-4 rounded-lg bg-light-surface border border-light-outline shadow-sm flex items-center gap-3">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsZDO6BGbR72yPEKc410Rxhp4Ud21gMWZ8IeO7zwIabyLmBKFOl8C--P_8a29K3XRNqdw2X0lFSqfse8AjG8ZXAk2TcWu9A_f0qpevHqXN_Zabjt0_zdOngYgwUaY4EBCpoqlk_bwpK5UzG0aJwG1NViCl2Is7g7PPnzGt9QB7H1QRVft_UCJm3h2AGvjWYCzwHOxzH6gmhLF2-3NvbcyE4QqrMhlG2D2j7IMC6HSlqcBEwIOofEJpDZlPrczjSQ" alt="Oakridge Public School" class="w-11 h-11 rounded-md object-cover border border-light-outline shrink-0" data-stitch-original-src="eaca541acd4634ae===../../images/school_logo_oakridge.jpg">
+        <div class="flex flex-col gap-0.5">
+          <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Oakridge Public School</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Indiranagar, Bengaluru • Session 2026–27</p>
+        </div>
+      </section>
+
+      <!-- Account Menu -->
+      <section aria-label="Account options" class="rounded-lg bg-light-surface border border-light-outline shadow-sm divide-y divide-light-outline">
+        <a href="#settings" class="p-3.5 flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">settings</span>
+            <span class="font-title text-label-lg text-light-on-surface" data-design-text-token="label-lg">Settings &amp; Preferences</span>
+          </div>
+          <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+        </a>
+        <a href="#support" class="p-3.5 flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">support_agent</span>
+            <span class="font-title text-label-lg text-light-on-surface" data-design-text-token="label-lg">Help &amp; School Support</span>
+          </div>
+          <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant" aria-hidden="true">chevron_right</span>
+        </a>
+        <button type="button" class="w-full p-3.5 flex items-center justify-between text-error">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">logout</span>
+            <span class="font-title text-label-lg" data-design-text-token="label-lg">Logout</span>
+          </div>
+        </button>
+      </section>
+    </main>
+
+    <!-- Persistent 4-item Bottom Navigation Bar -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-light-surface border-t border-light-outline px-2 py-2 grid grid-cols-4 items-center z-20">
+      <a href="../home-dashboard/HomeDashboard.html" class="flex flex-col items-center gap-1 py-1 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+
+      <a href="../academics/AcademicsDashboard.html" class="flex flex-col items-center gap-1 py-1 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu_book</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Academics</span>
+      </a>
+
+      <a href="../games/GamesDashboard.html" class="flex flex-col items-center gap-1 py-1 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">sports_esports</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Games</span>
+      </a>
+
+      <a href="../profile/ProfileDashboard.html" aria-current="page" class="flex flex-col items-center gap-1 py-1 text-light-on-primary-container">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>

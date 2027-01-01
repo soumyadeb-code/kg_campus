@@ -1,0 +1,574 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Dashboard — KG Campus</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="13e1f4af58e3852d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-green': '#00A86B',
+        'dark-navy': '#10192C',
+        'light-mint': '#E8F8F2',
+        'secondary-text': '#475569',
+        'border': '#E2E8F0',
+        'success': '#16A34A',
+        'on-success': '#FFFFFF',
+        'warning': '#F59E0B',
+        'on-warning': '#10192C',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'light-primary': '#00875A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E8F8F2',
+        'light-on-primary-container': '#006644',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#10192C',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#10192C',
+        'light-surface-variant': '#F1F5F9',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#E2E8F0',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#34D399',
+        'dark-on-primary': '#062E20',
+        'dark-primary-container': '#064E3B',
+        'dark-on-primary-container': '#A7F3D0',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#1E293B',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#334155',
+        'dark-outline-variant': '#475569',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-background flex flex-col justify-between pb-20">
+    <!-- Main Scrollable Content -->
+    <main class="flex flex-col gap-5 px-4 pt-5 pb-4">
+      <!-- Dashboard Header -->
+      <header class="flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgtNWQUpRJLnFQfhDljHzqaNpUkHmooDvj-XAAyb8RWGjRbk0WyVJQBmzlXiciOi0mZv1MOzmhUCLeX5oT0cHR1CcDGCgECM3w4WOQvjz4qQPY0Ffnozy2_zAvYkwB9V9Bms3ehN75XxZeYYE5UCXp1xyqhw5fQ646SSNMgG-M1ftr5Slyhnb-nJshaUFGIix3fXExewRn0p1HrfcmpmjzrGxRsQr2fsVoxqX6Iqtm3RVLsO1ggATD" alt="Aarav Sharma" class="w-12 h-12 rounded-full object-cover border border-light-outline shrink-0" data-stitch-original-src="8ddc54681597d940===../../images/student_aarav.jpg">
+          <div class="flex flex-col">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Good Morning, Parent</span>
+            <div class="flex items-center gap-1">
+              <h1 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Aarav Sharma</h1>
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+            </div>
+            <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">
+              Class 5-A • Oakridge Public School
+            </span>
+          </div>
+        </div>
+
+        <!-- Notification Icon with Badge -->
+        <div class="relative shrink-0">
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="3 unread notifications" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface border border-light-outline text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">notifications</span>
+          </button>
+          <!-- COMPONENT: badge-numeric -->
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-5 h-5 px-1.5 rounded-full bg-error text-on-error tabular-nums border-2 border-light-background">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">3</span>
+          </span>
+        </div>
+      </header>
+
+      <!-- Today's School & Transport Schedule (Compact) -->
+      <section aria-label="Today&#39;s school and transport schedule" class="p-3.5 rounded-lg bg-light-surface border border-light-outline flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <span class="material-symbols-outlined text-[22px] text-light-primary shrink-0" aria-hidden="true">schedule</span>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">11:00 AM – 2:00 PM</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Pickup 10:00 AM • Drop 2:00 PM</span>
+          </div>
+        </div>
+        <span class="font-label text-label-sm text-light-on-primary-container bg-light-primary-container px-2.5 py-1 rounded-full shrink-0" data-design-text-token="label-sm">Car</span>
+      </section>
+
+      <!-- Class Position, Points & Share Hero Card -->
+      <section aria-label="Class rank and points" class="relative overflow-hidden p-4 rounded-xl bg-light-primary text-light-on-primary flex items-center justify-between gap-3 shadow-sm">
+        <div class="absolute -top-6 -right-4 w-24 h-24 rounded-full bg-light-surface/10 pointer-events-none" aria-hidden="true"></div>
+        <span class="material-symbols-outlined absolute bottom-1 right-20 text-[16px] text-light-surface/25 pointer-events-none" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+        <div class="flex items-center gap-3 min-w-0 z-10">
+          <span class="w-12 h-12 rounded-full bg-light-surface/20 text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[28px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">emoji_events</span>
+          </span>
+          <div class="flex flex-col gap-0.5 min-w-0">
+            <div class="flex items-center gap-2">
+              <span class="font-headline text-headline-sm text-light-on-primary tabular-nums whitespace-nowrap" data-design-text-token="headline-sm">Position #1</span>
+              <span class="font-label text-label-sm text-light-on-primary-container bg-light-surface px-2.5 py-0.5 rounded-full tabular-nums whitespace-nowrap" data-design-text-token="label-sm">240 pts</span>
+            </div>
+            <span class="font-body text-body-sm text-light-on-primary" data-design-text-token="body-sm">Class 5-A • Star Achiever</span>
+          </div>
+        </div>
+        <button type="button" id="openSharePosterBtn" class="z-10 inline-flex items-center gap-1 px-3 py-2 rounded-full bg-light-surface text-light-on-primary-container font-label text-label-sm shrink-0 hover:opacity-95 transition-opacity focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-surface">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">share</span>
+          <span data-design-text-token="label-sm">Share</span>
+        </button>
+      </section>
+
+      <!-- Overview Cards (2-Column Row) -->
+      <section aria-label="Daily overview" class="grid grid-cols-2 gap-3 items-stretch">
+        <!-- Today's Attendance -->
+        <article class="h-full p-3.5 rounded-xl bg-light-surface border border-light-outline flex flex-col justify-between gap-3">
+          <div class="flex items-center justify-between gap-1">
+            <span class="w-9 h-9 rounded-lg bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">event_available</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-primary-container bg-light-primary-container px-2 py-0.5 rounded-full" data-design-text-token="label-sm">Present</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Attendance</span>
+            <span class="font-headline text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">08:12 AM</span>
+          </div>
+        </article>
+
+        <!-- Pending Fees -->
+        <article class="h-full p-3.5 rounded-xl bg-light-surface border border-light-outline flex flex-col justify-between gap-3">
+          <div class="flex items-center justify-between gap-1">
+            <span class="w-9 h-9 rounded-lg bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance_wallet</span>
+            </span>
+            <span class="font-label text-label-sm text-on-warning bg-warning px-2 py-0.5 rounded-full" data-design-text-token="label-sm">Due Soon</span>
+          </div>
+          <div class="flex flex-col gap-0.5">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Pending Fees</span>
+            <span class="font-headline text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">₹4,500</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Quick Access -->
+      <section aria-label="Quick access" class="flex flex-col gap-3">
+        <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Quick Access</h2>
+        <div class="grid grid-cols-4 gap-2.5">
+          <a href="../attendance/AttendanceDashboard.html" class="py-3 px-1.5 rounded-xl bg-light-surface border border-light-outline flex flex-col items-center gap-2 text-center hover:border-light-primary transition-colors duration-state-change">
+            <span class="w-11 h-11 rounded-xl bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">calendar_month</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Attendance</span>
+          </a>
+
+          <a href="../fees/FeesDashboard.html" class="py-3 px-1.5 rounded-xl bg-light-surface border border-light-outline flex flex-col items-center gap-2 text-center hover:border-light-primary transition-colors duration-state-change">
+            <span class="w-11 h-11 rounded-xl bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">account_balance_wallet</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Fees</span>
+          </a>
+
+          <button type="button" id="openDriverInfoBtn" class="py-3 px-1.5 rounded-xl bg-light-surface border border-light-outline flex flex-col items-center gap-2 text-center hover:border-light-primary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span class="w-11 h-11 rounded-xl bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">directions_bus</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Transport</span>
+          </button>
+
+          <a href="../games/GamesDashboard.html" class="py-3 px-1.5 rounded-xl bg-light-surface border border-light-outline flex flex-col items-center gap-2 text-center hover:border-light-primary transition-colors duration-state-change">
+            <span class="w-11 h-11 rounded-xl bg-light-primary-container text-light-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">sports_esports</span>
+            </span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Games</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Today's Classes (Graphical & Concise) -->
+      <section aria-label="Today&#39;s classes routine" class="p-4 rounded-xl bg-light-surface border border-light-outline flex flex-col gap-3">
+        <div class="flex items-center justify-between gap-2">
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Today&#39;s Classes</h2>
+          <a href="../timetable/Timetable.html" class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Full Routine</a>
+        </div>
+
+        <div class="flex flex-col gap-2.5">
+          <!-- Period 1 -->
+          <div class="p-3 rounded-lg bg-light-primary-container flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <span class="w-9 h-9 rounded-lg bg-light-surface text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">calculate</span>
+              </span>
+              <div class="flex flex-col min-w-0">
+                <span class="font-title text-label-lg text-light-on-surface truncate" data-design-text-token="label-lg">Mathematics</span>
+                <span class="font-body text-body-sm text-light-on-primary-container truncate" data-design-text-token="body-sm">Mrs. Kavita Rao</span>
+              </div>
+            </div>
+            <span class="font-label text-label-sm text-light-on-primary-container tabular-nums shrink-0" data-design-text-token="label-sm">11:00 AM</span>
+          </div>
+
+          <!-- Period 2 -->
+          <div class="p-3 rounded-lg bg-light-background flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <span class="w-9 h-9 rounded-lg bg-light-surface border border-light-outline text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">science</span>
+              </span>
+              <div class="flex flex-col min-w-0">
+                <span class="font-title text-label-lg text-light-on-surface truncate" data-design-text-token="label-lg">Science</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant truncate" data-design-text-token="body-sm">Mr. Rajesh Verma</span>
+              </div>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">11:35 AM</span>
+          </div>
+
+          <!-- Period 3 -->
+          <div class="p-3 rounded-lg bg-light-background flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2.5 min-w-0">
+              <span class="w-9 h-9 rounded-lg bg-light-surface border border-light-outline text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu_book</span>
+              </span>
+              <div class="flex flex-col min-w-0">
+                <span class="font-title text-label-lg text-light-on-surface truncate" data-design-text-token="label-lg">English</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant truncate" data-design-text-token="body-sm">Ms. Priya Nair</span>
+              </div>
+            </div>
+            <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums shrink-0" data-design-text-token="label-sm">12:10 PM</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Latest Updates -->
+      <section aria-label="Latest updates" class="flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Latest Updates</h2>
+          <a href="../notices/NoticeDashboard.html" class="font-label text-label-md text-light-on-primary-container">
+            <span data-design-text-token="label-md">View all</span>
+          </a>
+        </div>
+
+        <article class="p-3.5 rounded-lg bg-light-surface border border-light-outline flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <span class="material-symbols-outlined text-[22px] text-light-primary shrink-0" aria-hidden="true">campaign</span>
+            <div class="flex flex-col gap-0.5 min-w-0">
+              <h3 class="font-title text-label-lg text-light-on-surface truncate" data-design-text-token="label-lg">Annual Sports Day Registration</h3>
+              <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Event • 24 Jan 2027</span>
+            </div>
+          </div>
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant shrink-0" aria-hidden="true">chevron_right</span>
+        </article>
+      </section>
+    </main>
+
+    <!-- Persistent 4-item Bottom Navigation Bar -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-light-surface border-t border-light-outline px-2 py-2 grid grid-cols-4 items-center z-20">
+      <a href="../home-dashboard/HomeDashboard.html" aria-current="page" class="flex flex-col items-center gap-1 py-1 text-light-on-primary-container">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+
+      <a href="../academics/AcademicsDashboard.html" class="flex flex-col items-center gap-1 py-1 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu_book</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Academics</span>
+      </a>
+
+      <a href="../games/GamesDashboard.html" class="flex flex-col items-center gap-1 py-1 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">sports_esports</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Games</span>
+      </a>
+
+      <a href="../profile/ProfileDashboard.html" class="flex flex-col items-center gap-1 py-1 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Transport Details Popup Modal -->
+  <div id="driverInfoModal" hidden role="dialog" aria-modal="true" aria-labelledby="driverInfoTitle" class="fixed inset-0 z-50 bg-dark-navy/40 flex items-center justify-center p-4">
+    <div class="w-full max-w-[358px] bg-light-surface border border-light-outline rounded-xl shadow-lg p-5 flex flex-col gap-3.5">
+      <div class="flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">directions_bus</span>
+          </span>
+          <div class="flex flex-col">
+            <h2 id="driverInfoTitle" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Transport Details</h2>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">School Bus • Route 4</span>
+          </div>
+        </div>
+        <button type="button" id="closeDriverInfoBtn" aria-label="Close transport details" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-background border border-light-outline text-light-on-surface hover:bg-light-surface-variant focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Driver Name, Phone & Side Call Button -->
+      <div class="p-3.5 rounded-lg bg-light-background border border-light-outline flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <span class="w-11 h-11 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+          </span>
+          <div class="flex flex-col min-w-0">
+            <span class="font-title text-label-lg text-light-on-surface" data-design-text-token="label-lg">Ramesh Kumar</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">+91 98450 12345</span>
+          </div>
+        </div>
+        <a href="tel:+919845012345" aria-label="Call driver Ramesh Kumar" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md shrink-0 hover:opacity-90 transition-opacity">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+          <span data-design-text-token="label-md">Call</span>
+        </a>
+      </div>
+
+      <!-- Google Maps Live View & Bus Route -->
+      <div class="p-3 rounded-lg bg-light-background border border-light-outline flex flex-col gap-2.5">
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-title text-label-md text-light-on-surface" data-design-text-token="label-md">Google Maps Live View</span>
+          <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm tabular-nums" data-design-text-token="label-sm">
+            <span class="w-1.5 h-1.5 rounded-full bg-light-primary"></span>
+            5 min away
+          </span>
+        </div>
+        <div class="relative w-full h-36 rounded-md overflow-hidden border border-light-outline bg-light-background">
+          <svg viewBox="0 0 320 144" class="w-full h-full" aria-label="Google Maps live view of bus route">
+            <rect width="320" height="144" fill="#F1F3F4"></rect>
+            <rect x="16" y="12" width="68" height="36" rx="6" fill="#CEEAD6"></rect>
+            <rect x="224" y="82" width="78" height="44" rx="6" fill="#CEEAD6"></rect>
+            <path d="M232 14 Q 268 8, 300 22 Q 306 42, 276 46 Q 244 44, 232 14 Z" fill="#D2E3FC"></path>
+            <path d="M0 40 H320 M0 96 H320 M96 0 V144 M210 0 V144" stroke="#FFFFFF" stroke-width="4.5"></path>
+            <path d="M0 84 L320 54" stroke="#FDE293" stroke-width="7" stroke-linecap="round"></path>
+            <path d="M0 84 L320 54" stroke="#FEF7E0" stroke-width="4.5" stroke-linecap="round"></path>
+            <text x="18" y="34" fill="#5F6368" font-size="7" font-family="Inter, sans-serif" font-weight="500">Indiranagar Park</text>
+            <text x="196" y="66" fill="#5F6368" font-size="7" font-family="Inter, sans-serif" font-weight="500" transform="rotate(-5 196 66)">100 Feet Rd</text>
+            <path d="M28 108 Q 92 104, 134 72 T 218 52 T 288 32" fill="none" stroke="#1A73E8" stroke-width="4.5" stroke-dasharray="6 4" stroke-linecap="round" opacity="0.45"></path>
+            <path d="M28 108 Q 92 104, 134 72" fill="none" stroke="#00A86B" stroke-width="5" stroke-linecap="round"></path>
+            <circle cx="28" cy="108" r="5" fill="#FFFFFF" stroke="#00A86B" stroke-width="2.5"></circle>
+            <circle cx="218" cy="52" r="5" fill="#FFFFFF" stroke="#1A73E8" stroke-width="2"></circle>
+            <circle cx="288" cy="32" r="6.5" fill="#10192C"></circle>
+            <circle cx="134" cy="72" r="12" fill="#00A86B" opacity="0.22"></circle>
+            <circle cx="134" cy="72" r="7.5" fill="#00A86B" stroke="#FFFFFF" stroke-width="2"></circle>
+          </svg>
+          <div class="absolute bottom-2 left-2 right-2 px-2.5 py-1.5 rounded-md bg-light-surface border border-light-outline flex items-center justify-between gap-2 shadow-sm">
+            <span class="font-body text-body-sm text-light-on-surface truncate" data-design-text-token="body-sm">800 m • 100 Feet Rd</span>
+            <span class="font-label text-label-sm text-light-on-primary-container tabular-nums shrink-0" data-design-text-token="label-sm">ETA 10:00 AM</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="../driver-info/DriverInfoPopup.html" class="w-full py-2.5 rounded-lg bg-light-primary-container text-light-on-primary-container font-label text-label-md text-center hover:opacity-90 transition-opacity" data-design-text-token="label-md">
+        View Full Route &amp; Stops
+      </a>
+    </div>
+  </div>
+
+  <!-- Student Achievement Poster Modal -->
+  <div id="sharePosterModal" hidden role="dialog" aria-modal="true" aria-labelledby="sharePosterTitle" class="fixed inset-0 z-50 bg-dark-navy/40 flex items-center justify-center p-4">
+    <div class="w-full max-w-[358px] bg-light-surface border border-light-outline rounded-xl shadow-lg p-5 flex flex-col gap-4">
+      <div class="flex items-center justify-between gap-2">
+        <h2 id="sharePosterTitle" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Achievement Poster</h2>
+        <button type="button" id="closeSharePosterBtn" aria-label="Close achievement poster" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-background border border-light-outline text-light-on-surface hover:bg-light-surface-variant">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- Poster Card Preview -->
+      <div class="p-5 rounded-xl bg-light-primary-container border border-light-primary flex flex-col items-center text-center gap-3">
+        <span class="font-label text-label-sm text-light-on-primary-container bg-light-surface px-3 py-1 rounded-full" data-design-text-token="label-sm">Oakridge Public School • KG Campus</span>
+
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgtNWQUpRJLnFQfhDljHzqaNpUkHmooDvj-XAAyb8RWGjRbk0WyVJQBmzlXiciOi0mZv1MOzmhUCLeX5oT0cHR1CcDGCgECM3w4WOQvjz4qQPY0Ffnozy2_zAvYkwB9V9Bms3ehN75XxZeYYE5UCXp1xyqhw5fQ646SSNMgG-M1ftr5Slyhnb-nJshaUFGIix3fXExewRn0p1HrfcmpmjzrGxRsQr2fsVoxqX6Iqtm3RVLsO1ggATD" alt="Aarav Sharma" class="w-16 h-16 rounded-full object-cover border-2 border-light-primary" data-stitch-original-src="8ddc54681597d940===../../images/student_aarav.jpg">
+
+        <div class="flex flex-col gap-0.5">
+          <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Aarav Sharma</h3>
+          <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Class 5-A • Star Achiever</span>
+        </div>
+
+        <div class="w-full grid grid-cols-3 gap-2 pt-1">
+          <div class="p-2.5 rounded-lg bg-light-surface flex flex-col gap-0.5">
+            <span class="font-headline text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">#1</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Class Rank</span>
+          </div>
+          <div class="p-2.5 rounded-lg bg-light-surface flex flex-col gap-0.5">
+            <span class="font-headline text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">240</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Points</span>
+          </div>
+          <div class="p-2.5 rounded-lg bg-light-surface flex flex-col gap-0.5">
+            <span class="font-headline text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">8</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Badges</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social Share Actions -->
+      <div class="flex flex-col gap-2">
+        <span class="font-label text-label-sm text-light-on-surface-variant text-center" data-design-text-token="label-sm">Share achievement poster on</span>
+        <div class="grid grid-cols-3 gap-2">
+          <button type="button" data-platform="WhatsApp" class="social-share-btn py-2.5 px-2 rounded-lg bg-light-primary text-light-on-primary font-label text-label-sm flex items-center justify-center gap-1 hover:opacity-90">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-sm">WhatsApp</span>
+          </button>
+          <button type="button" data-platform="Instagram" class="social-share-btn py-2.5 px-2 rounded-lg bg-light-surface border border-light-outline text-light-on-surface font-label text-label-sm flex items-center justify-center gap-1 hover:border-light-primary">
+            <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">photo_camera</span>
+            <span data-design-text-token="label-sm">Instagram</span>
+          </button>
+          <button type="button" data-platform="Copy Link" class="social-share-btn py-2.5 px-2 rounded-lg bg-light-surface border border-light-outline text-light-on-surface font-label text-label-sm flex items-center justify-center gap-1 hover:border-light-primary">
+            <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">content_copy</span>
+            <span data-design-text-token="label-sm">Copy Link</span>
+          </button>
+        </div>
+        <span id="shareFeedback" class="font-body text-body-sm text-light-on-primary-container text-center" hidden data-design-text-token="body-sm"></span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const bellBadge = document.querySelector('[data-component-id="badge-numeric"]');
+      const navBadge = document.getElementById('navNoticeCounter');
+      const navLink = document.getElementById('navNoticesLink');
+
+      function hideBadges() {
+        if (bellBadge) bellBadge.hidden = true;
+        if (navBadge) navBadge.hidden = true;
+      }
+
+      try {
+        if (sessionStorage.getItem('kg_notices_read') === 'true') {
+          hideBadges();
+        }
+      } catch (e) {}
+
+      if (navLink) {
+        navLink.addEventListener('click', function () {
+          try {
+            sessionStorage.setItem('kg_notices_read', 'true');
+          } catch (e) {}
+          hideBadges();
+        });
+      }
+
+      const openDriverBtn = document.getElementById('openDriverInfoBtn');
+      const closeDriverBtn = document.getElementById('closeDriverInfoBtn');
+      const driverModal = document.getElementById('driverInfoModal');
+
+      if (openDriverBtn && driverModal) {
+        openDriverBtn.addEventListener('click', function () {
+          driverModal.hidden = false;
+        });
+      }
+
+      if (closeDriverBtn && driverModal) {
+        closeDriverBtn.addEventListener('click', function () {
+          driverModal.hidden = true;
+        });
+      }
+
+      if (driverModal) {
+        driverModal.addEventListener('click', function (e) {
+          if (e.target === driverModal) {
+            driverModal.hidden = true;
+          }
+        });
+      }
+
+      const openShareBtn = document.getElementById('openSharePosterBtn');
+      const closeShareBtn = document.getElementById('closeSharePosterBtn');
+      const shareModal = document.getElementById('sharePosterModal');
+      const shareFeedback = document.getElementById('shareFeedback');
+
+      if (openShareBtn && shareModal) {
+        openShareBtn.addEventListener('click', function () {
+          shareModal.hidden = false;
+          if (shareFeedback) shareFeedback.hidden = true;
+        });
+      }
+
+      if (closeShareBtn && shareModal) {
+        closeShareBtn.addEventListener('click', function () {
+          shareModal.hidden = true;
+        });
+      }
+
+      if (shareModal) {
+        shareModal.addEventListener('click', function (e) {
+          if (e.target === shareModal) {
+            shareModal.hidden = true;
+          }
+        });
+      }
+
+      document.querySelectorAll('.social-share-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const platform = btn.getAttribute('data-platform');
+          if (shareFeedback) {
+            shareFeedback.textContent = platform === 'Copy Link'
+              ? 'Achievement poster link copied!'
+              : 'Ready to share poster on ' + platform + '!';
+            shareFeedback.hidden = false;
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

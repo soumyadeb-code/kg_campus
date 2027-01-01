@@ -1,0 +1,6 @@
+{
+  "name": "KG Campus",
+  "description": "Parent and student school companion by ShikshaDuar for attendance, academics, fees, notices, growth reports, and Brain Gym.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,334 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fees Dashboard — KG Campus</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="13e1f4af58e3852d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-green': '#00A86B',
+        'dark-navy': '#10192C',
+        'light-mint': '#E8F8F2',
+        'secondary-text': '#475569',
+        'border': '#E2E8F0',
+        'success': '#16A34A',
+        'on-success': '#FFFFFF',
+        'warning': '#F59E0B',
+        'on-warning': '#10192C',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'light-primary': '#00875A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E8F8F2',
+        'light-on-primary-container': '#006644',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#10192C',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#10192C',
+        'light-surface-variant': '#F1F5F9',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#E2E8F0',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#34D399',
+        'dark-on-primary': '#062E20',
+        'dark-primary-container': '#064E3B',
+        'dark-on-primary-container': '#A7F3D0',
+        'dark-background': '#0B1120',
+        'dark-on-background': '#F1F5F9',
+        'dark-surface': '#1E293B',
+        'dark-on-surface': '#F1F5F9',
+        'dark-surface-variant': '#334155',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#334155',
+        'dark-outline-variant': '#475569',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-light-background flex flex-col justify-between pb-20">
+    <main class="flex flex-col gap-5 px-4 pt-5 pb-4">
+      <!-- Contextual Header -->
+      <header class="flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Go back" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface border border-light-outline text-light-on-surface hover:bg-light-surface-variant">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+          </button>
+          <div class="flex flex-col">
+            <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Fees &amp; Payments</h1>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Aarav Sharma • Class 5-A</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Top Advance & Due Summary Card -->
+      <section aria-label="Fee summary" class="p-4 rounded-lg bg-light-surface border border-light-outline shadow-sm flex flex-col gap-4">
+        <div class="grid grid-cols-2 gap-3">
+          <div class="p-3 rounded-md bg-light-background border border-light-outline flex flex-col gap-1">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Total Due Amount</span>
+            <span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">₹2,500</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Old ₹400 + Unpaid ₹2,100</span>
+          </div>
+          <div class="p-3 rounded-md bg-light-primary-container border border-light-outline flex flex-col gap-1">
+            <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Advance Amount</span>
+            <span class="font-headline text-headline-lg text-light-on-primary-container tabular-nums" data-design-text-token="headline-lg">₹500</span>
+            <span class="font-body text-body-sm text-light-on-primary-container" data-design-text-token="body-sm">Available credit</span>
+          </div>
+        </div>
+
+        <!-- COMPONENT: button-primary -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:opacity-90">
+          <span data-design-text-token="label-lg">Pay ₹2,500 Now</span>
+        </button>
+      </section>
+
+      <!-- Monthly Fee Info -->
+      <section aria-label="Monthly fee info" class="p-4 rounded-lg bg-light-surface border border-light-outline shadow-sm flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Monthly Fee Info</h2>
+          <span class="font-label text-label-md text-light-on-primary-container tabular-nums" data-design-text-token="label-md">₹1,050 / mo</span>
+        </div>
+        <div class="grid grid-cols-2 gap-3 pt-2 border-t border-light-outline">
+          <div class="flex items-center justify-between p-2.5 rounded-md bg-light-background">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tuition Fee</span>
+            <span class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">₹500</span>
+          </div>
+          <div class="flex items-center justify-between p-2.5 rounded-md bg-light-background">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Bus Fee</span>
+            <span class="font-label text-label-lg text-light-on-surface tabular-nums" data-design-text-token="label-lg">₹550</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PhonePe-style Date-Wise Receipts & Monthly Dues -->
+      <section aria-label="Recent receipts and dues" class="flex flex-col gap-3">
+        <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Recent Receipts &amp; Dues</h2>
+
+        <div class="rounded-lg bg-light-surface border border-light-outline shadow-sm overflow-hidden">
+          <!-- PhonePe-style Filter Pills Row -->
+          <div class="px-3.5 py-3 border-b border-light-outline flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <button type="button" class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-surface border border-light-outline text-light-on-surface font-label text-label-sm">
+                <span data-design-text-token="label-sm">Month</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_drop_down</span>
+              </button>
+              <button type="button" class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-surface border border-light-outline text-light-on-surface font-label text-label-sm">
+                <span data-design-text-token="label-sm">Categories</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_drop_down</span>
+              </button>
+            </div>
+            <button type="button" class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-light-surface border border-light-outline text-light-on-surface font-label text-label-sm">
+              <span data-design-text-token="label-sm">Filters</span>
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_drop_down</span>
+            </button>
+          </div>
+
+          <!-- Transaction Rows -->
+          <div class="divide-y divide-light-outline">
+            <!-- February 2027 Due -->
+            <article class="p-3.5 flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="w-10 h-10 rounded-md bg-light-background border border-light-outline text-light-on-surface flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">north_east</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span class="font-title text-label-lg text-light-on-surface" data-design-text-token="label-lg">February 2027 Due</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tuition ₹500 + Bus ₹550</span>
+                  </div>
+                </div>
+                <span class="font-headline text-title-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="title-md">₹1,050</span>
+              </div>
+              <div class="flex items-center justify-between pl-[52px]">
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">10 Feb 2027</span>
+                <span class="font-label text-label-sm text-on-warning bg-warning px-2 py-0.5 rounded-full" data-design-text-token="label-sm">Due • Pay Now</span>
+              </div>
+            </article>
+
+            <!-- January 2027 Due -->
+            <article class="p-3.5 flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="w-10 h-10 rounded-md bg-light-background border border-light-outline text-light-on-surface flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">north_east</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span class="font-title text-label-lg text-light-on-surface" data-design-text-token="label-lg">January 2027 Due</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Tuition ₹500 + Bus ₹550</span>
+                  </div>
+                </div>
+                <span class="font-headline text-title-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="title-md">₹1,050</span>
+              </div>
+              <div class="flex items-center justify-between pl-[52px]">
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">10 Jan 2027</span>
+                <span class="font-label text-label-sm text-on-warning bg-warning px-2 py-0.5 rounded-full" data-design-text-token="label-sm">Due • Pay Now</span>
+              </div>
+            </article>
+
+            <!-- Inventory Bill (Paid) -->
+            <article class="p-3.5 flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="w-10 h-10 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">south_west</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span class="font-title text-label-lg text-light-on-surface" data-design-text-token="label-lg">Inventory Bill</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Uniform &amp; Books</span>
+                  </div>
+                </div>
+                <span class="font-headline text-title-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="title-md">₹1,200</span>
+              </div>
+              <div class="flex items-center justify-between pl-[52px]">
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">05 Dec 2026</span>
+                <button type="button" class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-primary-container">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">download</span>
+                  <span data-design-text-token="label-sm">Download Receipt</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Service Bill (Paid) -->
+            <article class="p-3.5 flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="w-10 h-10 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">south_west</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span class="font-title text-label-lg text-light-on-surface" data-design-text-token="label-lg">Service Bill</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">ID Card &amp; Lab</span>
+                  </div>
+                </div>
+                <span class="font-headline text-title-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="title-md">₹350</span>
+              </div>
+              <div class="flex items-center justify-between pl-[52px]">
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">18 Nov 2026</span>
+                <button type="button" class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-primary-container">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">download</span>
+                  <span data-design-text-token="label-sm">Download Receipt</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Admission & Registration (Paid) -->
+            <article class="p-3.5 flex flex-col gap-2">
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                  <span class="w-10 h-10 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[20px]" aria-hidden="true">south_west</span>
+                  </span>
+                  <div class="flex flex-col">
+                    <span class="font-title text-label-lg text-light-on-surface" data-design-text-token="label-lg">Admission &amp; Registration</span>
+                    <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Session 2026–27</span>
+                  </div>
+                </div>
+                <span class="font-headline text-title-md text-light-on-surface tabular-nums shrink-0" data-design-text-token="title-md">₹3,500</span>
+              </div>
+              <div class="flex items-center justify-between pl-[52px]">
+                <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">10 Apr 2026</span>
+                <button type="button" class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-primary-container">
+                  <span class="material-symbols-outlined text-[14px]" aria-hidden="true">download</span>
+                  <span data-design-text-token="label-sm">Download Receipt</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Persistent 4-item Bottom Navigation Bar -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-light-surface border-t border-light-outline px-2 py-2 grid grid-cols-4 items-center z-20">
+      <a href="../home-dashboard/HomeDashboard.html" aria-current="page" class="flex flex-col items-center gap-1 py-1 text-light-on-primary-container">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+      </a>
+      <a href="../academics/AcademicsDashboard.html" class="flex flex-col items-center gap-1 py-1 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu_book</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Academics</span>
+      </a>
+      <a href="../games/GamesDashboard.html" class="flex flex-col items-center gap-1 py-1 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">sports_esports</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Games</span>
+      </a>
+      <a href="../profile/ProfileDashboard.html" class="flex flex-col items-center gap-1 py-1 text-light-on-surface-variant hover:text-light-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+      </a>
+    </nav>
+  </div>
+
+
+</body></html>
